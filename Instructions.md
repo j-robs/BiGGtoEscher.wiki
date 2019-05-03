@@ -3,9 +3,12 @@
 First, a model file must be prepared from BiGG. To download a model from BiGG, go to the model’s page, for example http://bigg.ucsd.edu/models/iRC1080, and click the SBML model download button. The file that will download will be in the .gz zipped format and must be extracted before you can use it. To collect the reactions, run the following code in python, replacing the file path in brackets with your own (note, the r before the file path is important as python will interpret backslashes, with the \U in particular opening a Unicode escape):
 
 `import cobra`
+
 `model_mixo = cobra.io.read_sbml_model(r"C:\Users\iRC1080.xml")`
+
 `for reaction in model_mixo.reactions:`
-   `print(reaction)`
+
+`    print(reaction)`
 
 This will print every reaction in your model on a separate line in your interpreter. These can then be copied all together and pasted into a .txt file.
 With your .txt file ready, run the code from https://github.com/j-robs/BiGGtoEscher in python and you will see the following message:
